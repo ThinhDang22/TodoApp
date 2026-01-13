@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.7\\com.example.todoapp-mergeDebugResources-43:\\layout\\row_task.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.7\\com.example.todoapp-main-46:\\layout\\row_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.7\\com.example.todoapp-mergeDebugResources-43:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.7\\com.example.todoapp-main-46:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.todoapp-mergeDebugResources-43:/layout/row_task.xml",
+        "source": "com.example.todoapp-main-46:/layout/row_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\8.7\\com.example.todoapp-mergeDebugResources-43:\\layout\\sheet_task_editor.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\8.7\\com.example.todoapp-main-46:\\layout\\sheet_task_editor.xml"
+    }
+]

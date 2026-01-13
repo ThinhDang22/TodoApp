@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_toggle_theme"
+        android:title="@string/menu_theme"
+        android:icon="@drawable/ic_light"
+        android:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_clear_done"
+        android:title="@string/menu_clear_done"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_export_share"
+        android:title="@string/menu_export_share"
+        android:showAsAction="never" />
+</menu>

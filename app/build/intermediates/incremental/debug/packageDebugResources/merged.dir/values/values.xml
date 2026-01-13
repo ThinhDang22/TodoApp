@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="card_high_bg">#FFF5F6</color>
+    <color name="card_high_stroke">#EF5350</color>
+    <color name="card_low_bg">#F3FBF4</color>
+    <color name="card_low_stroke">#66BB6A</color>
+    <color name="card_med_bg">#FFFBF0</color>
+    <color name="card_med_stroke">#FFB300</color>
+    <color name="colorBackground">#FAFAFF</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSecondary">#002229</color>
+    <color name="colorOnSurface">#111123</color>
+    <color name="colorOutline">#E0E0EC</color>
+    <color name="colorPrimary">#4F46E5</color>
+    <color name="colorSecondary">#06B6D4</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="due_overdue_bg">#FDECEA</color>
+    <color name="due_overdue_stroke">#D32F2F</color>
+    <color name="due_overdue_text">#B71C1C</color>
+    <color name="due_soon_bg">#E3F2FD</color>
+    <color name="due_soon_stroke">#42A5F5</color>
+    <color name="due_soon_text">#0D47A1</color>
+    <color name="due_today_bg">#FFF3E0</color>
+    <color name="due_today_stroke">#FB8C00</color>
+    <color name="due_today_text">#E65100</color>
+    <color name="priority_high_bg">#FFEBEE</color>
+    <color name="priority_high_stroke">#EF5350</color>
+    <color name="priority_high_text">#B71C1C</color>
+    <color name="priority_low_bg">#E8F5E9</color>
+    <color name="priority_low_stroke">#66BB6A</color>
+    <color name="priority_low_text">#1B5E20</color>
+    <color name="priority_med_bg">#FFF8E1</color>
+    <color name="priority_med_stroke">#FFB300</color>
+    <color name="priority_med_text">#7A4F00</color>
+    <string name="active">Chưa xong</string>
+    <string name="add_task">Thêm việc</string>
+    <string name="all">Tất cả</string>
+    <string name="app_name">To Do App</string>
+    <string name="cancel">Hủy</string>
+    <string name="clear_due">Xóa hạn</string>
+    <string name="deleted">Đã xóa</string>
+    <string name="done">Đã xong</string>
+    <string name="due_none">Chưa đặt</string>
+    <string name="due_set">Đã đặt</string>
+    <string name="edit_task">Sửa việc</string>
+    <string name="empty_desc">Thêm việc mới bằng nút + hoặc nhập nhanh phía trên.</string>
+    <string name="empty_title">Chưa có việc nào</string>
+    <string name="export_subject">todoapp export</string>
+    <string name="hint_quick_add">Thêm nhanh…</string>
+    <string name="mark_done">Hoàn thành</string>
+    <string name="menu_clear_done">Xóa mục đã xong</string>
+    <string name="menu_export_share">Xuất &amp; chia sẻ</string>
+    <string name="menu_theme">Đổi giao diện</string>
+    <string name="newest">Mới nhất</string>
+    <string name="notes">Ghi chú</string>
+    <string name="pick_due">Chọn ngày giờ</string>
+    <string name="priority">Ưu tiên</string>
+    <string name="priority_high">Cao</string>
+    <string name="priority_low">Thấp</string>
+    <string name="priority_med">Vừa</string>
+    <string name="save">Lưu</string>
+    <string name="search_hint">Tìm kiếm…</string>
+    <string name="share_via">Chia sẻ bằng</string>
+    <string name="sort_due">Gần hạn</string>
+    <string name="stats_active">Chưa xong</string>
+    <string name="stats_done">Đã xong</string>
+    <string name="stats_total">Tổng</string>
+    <string name="task_due">Hạn</string>
+    <string name="title">Tiêu đề</string>
+    <string name="undo">Hoàn tác</string>
+    <string name="zero">0</string>
+    <style name="Theme.todoapp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+
+        
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">true</item>
+    </style>
+</resources>

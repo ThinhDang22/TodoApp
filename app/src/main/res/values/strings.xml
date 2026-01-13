@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">To Do App</string>
+
+    <string name="hint_quick_add">Thêm nhanh…</string>
+    <string name="search_hint">Tìm kiếm…</string>
+
+    <string name="empty_title">Chưa có việc nào</string>
+    <string name="empty_desc">Thêm việc mới bằng nút + hoặc nhập nhanh phía trên.</string>
+
+    <!-- Filter -->
+    <string name="all">Tất cả</string>
+    <string name="active">Chưa xong</string>
+    <string name="done">Đã xong</string>
+
+    <!-- Sort -->
+    <string name="newest">Mới nhất</string>
+    <string name="sort_due">Gần hạn</string>
+    <string name="priority">Ưu tiên</string>
+
+    <!-- Stats -->
+    <string name="stats_total">Tổng</string>
+    <string name="stats_active">Chưa xong</string>
+    <string name="stats_done">Đã xong</string>
+    <string name="zero">0</string>
+
+    <!-- Task editor -->
+    <string name="add_task">Thêm việc</string>
+    <string name="edit_task">Sửa việc</string>
+    <string name="title">Tiêu đề</string>
+    <string name="notes">Ghi chú</string>
+    <string name="mark_done">Hoàn thành</string>
+
+    <string name="task_due">Hạn</string>
+    <string name="due_none">Chưa đặt</string>
+    <string name="due_set">Đã đặt</string>
+    <string name="pick_due">Chọn ngày giờ</string>
+    <string name="clear_due">Xóa hạn</string>
+
+    <!-- Common -->
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+
+    <!-- Priority -->
+    <string name="priority_low">Thấp</string>
+    <string name="priority_med">Vừa</string>
+    <string name="priority_high">Cao</string>
+
+    <!-- Actions -->
+    <string name="deleted">Đã xóa</string>
+    <string name="undo">Hoàn tác</string>
+
+    <!-- Menu -->
+    <string name="menu_theme">Đổi giao diện</string>
+    <string name="menu_clear_done">Xóa mục đã xong</string>
+    <string name="menu_export_share">Xuất &amp; chia sẻ</string>
+    <string name="export_subject">todoapp export</string>
+    <string name="share_via">Chia sẻ bằng</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================== -->
+    <!-- APP BASE COLORS (LIGHT) -->
+    <!-- ===================== -->
+    <color name="colorPrimary">#4F46E5</color>        <!-- Indigo -->
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <color name="colorSecondary">#06B6D4</color>      <!-- Cyan -->
+    <color name="colorOnSecondary">#002229</color>
+
+    <color name="colorBackground">#FAFAFF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#111123</color>
+    <color name="colorOutline">#E0E0EC</color>
+
+    <!-- ===================== -->
+    <!-- PRIORITY CHIP (LIGHT) -->
+    <!-- ===================== -->
+    <!-- Low -->
+    <color name="priority_low_bg">#E8F5E9</color>
+    <color name="priority_low_stroke">#66BB6A</color>
+    <color name="priority_low_text">#1B5E20</color>
+
+    <!-- Medium -->
+    <color name="priority_med_bg">#FFF8E1</color>
+    <color name="priority_med_stroke">#FFB300</color>
+    <color name="priority_med_text">#7A4F00</color>
+
+    <!-- High -->
+    <color name="priority_high_bg">#FFEBEE</color>
+    <color name="priority_high_stroke">#EF5350</color>
+    <color name="priority_high_text">#B71C1C</color>
+
+    <!-- ===================== -->
+    <!-- DUE / DEADLINE (LIGHT) -->
+    <!-- ===================== -->
+    <!-- ❌ Overdue -->
+    <color name="due_overdue_bg">#FDECEA</color>
+    <color name="due_overdue_stroke">#D32F2F</color>
+    <color name="due_overdue_text">#B71C1C</color>
+
+    <!-- ⏰ Today / < 24h -->
+    <color name="due_today_bg">#FFF3E0</color>
+    <color name="due_today_stroke">#FB8C00</color>
+    <color name="due_today_text">#E65100</color>
+
+    <!-- ⚠️ Soon / < 3 days -->
+    <color name="due_soon_bg">#E3F2FD</color>
+    <color name="due_soon_stroke">#42A5F5</color>
+    <color name="due_soon_text">#0D47A1</color>
+
+    <!-- ===================== -->
+    <!-- CARD TINT BY PRIORITY -->
+    <!-- ===================== -->
+    <color name="card_low_bg">#F3FBF4</color>
+    <color name="card_med_bg">#FFFBF0</color>
+    <color name="card_high_bg">#FFF5F6</color>
+
+    <color name="card_low_stroke">#66BB6A</color>
+    <color name="card_med_stroke">#FFB300</color>
+    <color name="card_high_stroke">#EF5350</color>
+
+</resources>
